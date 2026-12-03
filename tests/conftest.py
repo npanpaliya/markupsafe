@@ -14,7 +14,6 @@ try:
 except ImportError:
     _speedups = None  # type: ignore
 
-
 def pytest_report_header() -> list[str]:
     """Return a list of strings to be displayed in the header of the report."""
     if sys.version_info >= (3, 13):
