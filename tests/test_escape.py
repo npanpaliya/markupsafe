@@ -7,7 +7,6 @@ import pytest
 from markupsafe import escape
 from markupsafe import Markup
 
-
 @pytest.mark.parametrize(
     ("value", "expect"),
     (
